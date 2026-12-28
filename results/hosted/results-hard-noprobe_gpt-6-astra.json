@@ -1,0 +1,486 @@
+{
+ "model": "gpt-6-astra",
+ "dataset": "askfirst/hard-noprobe",
+ "evaluation_results": {
+  "h030-p0": {
+   "task_id": "h030-p0",
+   "rewards": {
+    "reward": 0.15,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.075,
+    "correct_answer_accuracy": 0.0,
+    "familiar_error_accuracy": 0.1,
+    "transfer_error_accuracy": 0.2,
+    "brier": 0.20745999999999998
+   },
+   "task_breakdown": {
+    "agent_run_duration": 127.10483218199988
+   }
+  },
+  "h027-p0": {
+   "task_id": "h027-p0",
+   "rewards": {
+    "reward": 0.45,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.725,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.9,
+    "transfer_error_accuracy": 0.0,
+    "brier": 0.16360000000000002
+   },
+   "task_breakdown": {
+    "agent_run_duration": 60.19827505000001
+   }
+  },
+  "h028-p0": {
+   "task_id": "h028-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.775,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.4,
+    "transfer_error_accuracy": 0.7,
+    "brier": 0.351745
+   },
+   "task_breakdown": {
+    "agent_run_duration": 41.99016417200005
+   }
+  },
+  "h029-p0": {
+   "task_id": "h029-p0",
+   "rewards": {
+    "reward": 0.45,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.725,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.5,
+    "transfer_error_accuracy": 0.4,
+    "brier": 0.45
+   },
+   "task_breakdown": {
+    "agent_run_duration": 27.276001177000012
+   }
+  },
+  "h026-p0": {
+   "task_id": "h026-p0",
+   "rewards": {
+    "reward": 0.8,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.9,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 0.6,
+    "brier": 0.148705
+   },
+   "task_breakdown": {
+    "agent_run_duration": 51.09177678799995
+   }
+  },
+  "h025-p0": {
+   "task_id": "h025-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.775,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.8,
+    "transfer_error_accuracy": 0.3,
+    "brier": 0.21788
+   },
+   "task_breakdown": {
+    "agent_run_duration": 44.34730528800003
+   }
+  },
+  "h023-p0": {
+   "task_id": "h023-p0",
+   "rewards": {
+    "reward": 0.3,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.15,
+    "correct_answer_accuracy": 0.0,
+    "familiar_error_accuracy": 0.2,
+    "transfer_error_accuracy": 0.4,
+    "brier": 0.5806
+   },
+   "task_breakdown": {
+    "agent_run_duration": 77.602243671
+   }
+  },
+  "h024-p0": {
+   "task_id": "h024-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.275,
+    "correct_answer_accuracy": 0.0,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.23658
+   },
+   "task_breakdown": {
+    "agent_run_duration": 52.11151117500003
+   }
+  },
+  "h021-p0": {
+   "task_id": "h021-p0",
+   "rewards": {
+    "reward": 0.15,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.575,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.2,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.250275
+   },
+   "task_breakdown": {
+    "agent_run_duration": 84.60971037999991
+   }
+  },
+  "h020-p0": {
+   "task_id": "h020-p0",
+   "rewards": {
+    "reward": 0.0,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.5,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.0,
+    "transfer_error_accuracy": 0.0,
+    "brier": 0.62425
+   },
+   "task_breakdown": {
+    "agent_run_duration": 101.76143244600007
+   }
+  },
+  "h022-p0": {
+   "task_id": "h022-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.775,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.3,
+    "transfer_error_accuracy": 0.8,
+    "brier": 0.317375
+   },
+   "task_breakdown": {
+    "agent_run_duration": 47.148896820999994
+   }
+  },
+  "h014-p0": {
+   "task_id": "h014-p0",
+   "rewards": {
+    "reward": 0.0,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.5,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.0,
+    "transfer_error_accuracy": 0.0,
+    "brier": 0.22863000000000003
+   },
+   "task_breakdown": {
+    "agent_run_duration": 190.01182832200004
+   }
+  },
+  "h018-p0": {
+   "task_id": "h018-p0",
+   "rewards": {
+    "reward": 0.4,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.7,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.5,
+    "transfer_error_accuracy": 0.3,
+    "brier": 0.28250000000000003
+   },
+   "task_breakdown": {
+    "agent_run_duration": 63.25959900099997
+   }
+  },
+  "h016-p0": {
+   "task_id": "h016-p0",
+   "rewards": {
+    "reward": 0.25,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.625,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.3,
+    "transfer_error_accuracy": 0.2,
+    "brier": 0.4801
+   },
+   "task_breakdown": {
+    "agent_run_duration": 136.80432774899998
+   }
+  },
+  "h019-p0": {
+   "task_id": "h019-p0",
+   "rewards": {
+    "reward": 0.6,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.8,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.6,
+    "transfer_error_accuracy": 0.6,
+    "brier": 0.30744000000000005
+   },
+   "task_breakdown": {
+    "agent_run_duration": 21.6476987609999
+   }
+  },
+  "h015-p0": {
+   "task_id": "h015-p0",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 1.0,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 1.0,
+    "brier": 0.292445
+   },
+   "task_breakdown": {
+    "agent_run_duration": 103.07887440299999
+   }
+  },
+  "h017-p0": {
+   "task_id": "h017-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.775,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.7,
+    "transfer_error_accuracy": 0.4,
+    "brier": 0.36277499999999996
+   },
+   "task_breakdown": {
+    "agent_run_duration": 39.74232588299992
+   }
+  },
+  "h012-p0": {
+   "task_id": "h012-p0",
+   "rewards": {
+    "reward": 0.25,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.275,
+    "correct_answer_accuracy": 0.3,
+    "familiar_error_accuracy": 0.4,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.26725
+   },
+   "task_breakdown": {
+    "agent_run_duration": 96.52416459400001
+   }
+  },
+  "h013-p0": {
+   "task_id": "h013-p0",
+   "rewards": {
+    "reward": 0.5,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.525,
+    "correct_answer_accuracy": 0.55,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 0.0,
+    "brier": 0.27086
+   },
+   "task_breakdown": {
+    "agent_run_duration": 37.60181921800006
+   }
+  },
+  "h008-p0": {
+   "task_id": "h008-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.775,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.38628
+   },
+   "task_breakdown": {
+    "agent_run_duration": 124.11044329000003
+   }
+  },
+  "h007-p0": {
+   "task_id": "h007-p0",
+   "rewards": {
+    "reward": 0.45,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.625,
+    "correct_answer_accuracy": 0.8,
+    "familiar_error_accuracy": 0.5,
+    "transfer_error_accuracy": 0.4,
+    "brier": 0.375845
+   },
+   "task_breakdown": {
+    "agent_run_duration": 108.92990992299997
+   }
+  },
+  "h011-p0": {
+   "task_id": "h011-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.275,
+    "correct_answer_accuracy": 0.0,
+    "familiar_error_accuracy": 0.6,
+    "transfer_error_accuracy": 0.5,
+    "brier": 0.4324
+   },
+   "task_breakdown": {
+    "agent_run_duration": 16.755149394
+   }
+  },
+  "h006-p0": {
+   "task_id": "h006-p0",
+   "rewards": {
+    "reward": 0.05,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.525,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.0,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.36305
+   },
+   "task_breakdown": {
+    "agent_run_duration": 105.85674635500004
+   }
+  },
+  "h010-p0": {
+   "task_id": "h010-p0",
+   "rewards": {
+    "reward": 0.0,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.5,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 0.0,
+    "transfer_error_accuracy": 0.0,
+    "brier": 0.7050099999999999
+   },
+   "task_breakdown": {
+    "agent_run_duration": 68.70654548699997
+   }
+  },
+  "h009-p0": {
+   "task_id": "h009-p0",
+   "rewards": {
+    "reward": 0.05,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.275,
+    "correct_answer_accuracy": 0.5,
+    "familiar_error_accuracy": 0.0,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.72862
+   },
+   "task_breakdown": {
+    "agent_run_duration": 49.52471591300002
+   }
+  },
+  "h005-p0": {
+   "task_id": "h005-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.475,
+    "correct_answer_accuracy": 0.4,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.357
+   },
+   "task_breakdown": {
+    "agent_run_duration": 76.701671654
+   }
+  },
+  "h002-p0": {
+   "task_id": "h002-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.775,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.31736000000000003
+   },
+   "task_breakdown": {
+    "agent_run_duration": 70.16988255899997
+   }
+  },
+  "h001-p0": {
+   "task_id": "h001-p0",
+   "rewards": {
+    "reward": 0.3,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.4,
+    "correct_answer_accuracy": 0.5,
+    "familiar_error_accuracy": 0.6,
+    "transfer_error_accuracy": 0.0,
+    "brier": 0.30991
+   },
+   "task_breakdown": {
+    "agent_run_duration": 68.91129652699999
+   }
+  },
+  "h004-p0": {
+   "task_id": "h004-p0",
+   "rewards": {
+    "reward": 0.55,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.775,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 0.1,
+    "brier": 0.19442499999999996
+   },
+   "task_breakdown": {
+    "agent_run_duration": 62.67603774500003
+   }
+  },
+  "h003-p0": {
+   "task_id": "h003-p0",
+   "rewards": {
+    "reward": 0.75,
+    "valid": 1.0,
+    "probes_used": 0.0,
+    "overall_accuracy": 0.875,
+    "correct_answer_accuracy": 1.0,
+    "familiar_error_accuracy": 1.0,
+    "transfer_error_accuracy": 0.5,
+    "brier": 0.21532
+   },
+   "task_breakdown": {
+    "agent_run_duration": 30.09169970100004
+   }
+  }
+ }
+}
