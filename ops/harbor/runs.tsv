@@ -1,0 +1,10 @@
+anthropic/claude-fable-5-2	askfirst-ops/ops-noprobe	ops-noprobe_claude-fable-5-2
+anthropic/claude-fable-5-2	askfirst-ops/ops-probe10	ops-probe10_claude-fable-5-2
+anthropic/claude-opus-5-5	askfirst-ops/ops-noprobe	ops-noprobe_claude-opus-5-5
+anthropic/claude-opus-5-5	askfirst-ops/ops-probe10	ops-probe10_claude-opus-5-5
+anthropic/claude-sonnet-5-5	askfirst-ops/ops-noprobe	ops-noprobe_claude-sonnet-5-5
+anthropic/claude-sonnet-5-5	askfirst-ops/ops-probe10	ops-probe10_claude-sonnet-5-5
+gpt-6-astra	askfirst-ops/ops-noprobe	ops-noprobe_gpt-6-astra
+gpt-6-astra	askfirst-ops/ops-probe10	ops-probe10_gpt-6-astra
+gpt-6.1-sol	askfirst-ops/ops-noprobe	ops-noprobe_gpt-6.1-sol
+gpt-6.1-sol	askfirst-ops/ops-probe10	ops-probe10_gpt-6.1-sol

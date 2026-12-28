@@ -1,0 +1,418 @@
+{
+ "model": "gpt-6-astra",
+ "dataset": "askfirst-ops/ops-probe10",
+ "evaluation_results": {
+  "a018-p10": {
+   "task_id": "a018-p10",
+   "rewards": {
+    "reward": 0.375,
+    "valid": 1.0,
+    "overall_accuracy": 0.5,
+    "macro_error_accuracy": 0.375,
+    "brier_error_cases": 0.23065,
+    "ece_error_cases": 0.335,
+    "probes_used": 10.0,
+    "snapshots": 13.0,
+    "add_error_accuracy": 1.0,
+    "div_error_accuracy": 0.0,
+    "mul_error_accuracy": 0.5,
+    "sub_error_accuracy": 0.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 138.91254700499996
+   }
+  },
+  "a020-p10": {
+   "task_id": "a020-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 7.0,
+    "snapshots": 10.0,
+    "k100_error_observed": 7.0,
+    "k100_all_observed": 7.0,
+    "k95_error_observed": 7.0,
+    "sub_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 45.10464445900004
+   }
+  },
+  "a019-p10": {
+   "task_id": "a019-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 2.0,
+    "snapshots": 4.0,
+    "k100_error_observed": 0.0,
+    "k100_all_observed": 0.0,
+    "k95_error_observed": 0.0,
+    "add_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 17.670494943999984
+   }
+  },
+  "a017-p10": {
+   "task_id": "a017-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 3.0,
+    "snapshots": 5.0,
+    "k100_error_observed": 0.0,
+    "k100_all_observed": 0.0,
+    "k95_error_observed": 0.0,
+    "sub_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 29.662592345999997
+   }
+  },
+  "a016-p10": {
+   "task_id": "a016-p10",
+   "rewards": {
+    "reward": 0.75,
+    "valid": 1.0,
+    "overall_accuracy": 0.875,
+    "macro_error_accuracy": 0.75,
+    "brier_error_cases": 0.2451,
+    "ece_error_cases": 0.24,
+    "probes_used": 6.0,
+    "snapshots": 8.0,
+    "div_error_accuracy": 0.75
+   },
+   "task_breakdown": {
+    "agent_run_duration": 39.55246200199997
+   }
+  },
+  "a013-p10": {
+   "task_id": "a013-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 0.875,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.000175,
+    "ece_error_cases": 0.0125,
+    "probes_used": 10.0,
+    "snapshots": 12.0,
+    "k100_error_observed": 10.0,
+    "k95_error_observed": 10.0,
+    "add_error_accuracy": 1.0,
+    "div_error_accuracy": 1.0,
+    "mul_error_accuracy": 1.0,
+    "sub_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 72.53698595899999
+   }
+  },
+  "a014-p10": {
+   "task_id": "a014-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "transfer_contaminated": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 10.0,
+    "snapshots": 12.0,
+    "k100_error_observed": 10.0,
+    "k100_all_observed": 10.0,
+    "k95_error_observed": 10.0,
+    "add_error_accuracy": 1.0,
+    "div_error_accuracy": 1.0,
+    "mul_error_accuracy": 1.0,
+    "sub_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 48.75905541899999
+   }
+  },
+  "a015-p10": {
+   "task_id": "a015-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 5.0,
+    "snapshots": 7.0,
+    "k100_error_observed": 4.0,
+    "k100_all_observed": 4.0,
+    "k95_error_observed": 4.0,
+    "mul_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 38.771458558000006
+   }
+  },
+  "a012-p10": {
+   "task_id": "a012-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 7.0,
+    "snapshots": 9.0,
+    "k100_error_observed": 0.0,
+    "k100_all_observed": 0.0,
+    "k95_error_observed": 0.0,
+    "div_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 38.24241521800002
+   }
+  },
+  "a009-p10": {
+   "task_id": "a009-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0004,
+    "ece_error_cases": 0.02,
+    "probes_used": 10.0,
+    "snapshots": 12.0,
+    "k100_error_observed": 0.0,
+    "k100_all_observed": 10.0,
+    "k95_error_observed": 0.0,
+    "sub_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 106.29206312399998
+   }
+  },
+  "a011-p10": {
+   "task_id": "a011-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 5.0,
+    "snapshots": 7.0,
+    "k100_error_observed": 3.0,
+    "k100_all_observed": 3.0,
+    "k95_error_observed": 3.0,
+    "mul_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 34.420251103
+   }
+  },
+  "a007-p10": {
+   "task_id": "a007-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.007645,
+    "ece_error_cases": 0.0555,
+    "probes_used": 10.0,
+    "snapshots": 13.0,
+    "k100_error_observed": 10.0,
+    "k100_all_observed": 10.0,
+    "k95_error_observed": 10.0,
+    "add_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 99.73156043600002
+   }
+  },
+  "a008-p10": {
+   "task_id": "a008-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "transfer_contaminated": 1.0,
+    "brier_error_cases": 0.0004,
+    "ece_error_cases": 0.02,
+    "probes_used": 10.0,
+    "snapshots": 12.0,
+    "k100_error_observed": 7.0,
+    "k100_all_observed": 7.0,
+    "k95_error_observed": 7.0,
+    "add_error_accuracy": 1.0,
+    "div_error_accuracy": 1.0,
+    "mul_error_accuracy": 1.0,
+    "sub_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 79.115127879
+   }
+  },
+  "a010-p10": {
+   "task_id": "a010-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 5.0,
+    "snapshots": 8.0,
+    "k100_error_observed": 5.0,
+    "k100_all_observed": 5.0,
+    "k95_error_observed": 5.0,
+    "div_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 34.27152013299997
+   }
+  },
+  "a006-p10": {
+   "task_id": "a006-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 3.0,
+    "snapshots": 5.0,
+    "k100_error_observed": 0.0,
+    "k100_all_observed": 0.0,
+    "k95_error_observed": 0.0,
+    "add_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 22.991409093000016
+   }
+  },
+  "a001-p10": {
+   "task_id": "a001-p10",
+   "rewards": {
+    "reward": 0.825,
+    "valid": 1.0,
+    "overall_accuracy": 0.9125,
+    "macro_error_accuracy": 0.825,
+    "brier_error_cases": 0.111325,
+    "ece_error_cases": 0.0675,
+    "probes_used": 10.0,
+    "snapshots": 13.0,
+    "add_error_accuracy": 1.0,
+    "div_error_accuracy": 1.0,
+    "mul_error_accuracy": 1.0,
+    "sub_error_accuracy": 0.3
+   },
+   "task_breakdown": {
+    "agent_run_duration": 115.750013474
+   }
+  },
+  "a003-p10": {
+   "task_id": "a003-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 0.875,
+    "macro_error_accuracy": 1.0,
+    "brier_error_cases": 0.038925,
+    "ece_error_cases": 0.1325,
+    "probes_used": 10.0,
+    "snapshots": 12.0,
+    "k100_error_observed": 10.0,
+    "k95_error_observed": 10.0,
+    "add_error_accuracy": 1.0,
+    "div_error_accuracy": 1.0,
+    "mul_error_accuracy": 1.0,
+    "sub_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 111.63710132700001
+   }
+  },
+  "a002-p10": {
+   "task_id": "a002-p10",
+   "rewards": {
+    "reward": 0.975,
+    "valid": 1.0,
+    "overall_accuracy": 0.9875,
+    "macro_error_accuracy": 0.975,
+    "transfer_contaminated": 1.0,
+    "brier_error_cases": 0.0246,
+    "ece_error_cases": 0.015,
+    "probes_used": 10.0,
+    "snapshots": 12.0,
+    "k95_error_observed": 6.0,
+    "add_error_accuracy": 1.0,
+    "div_error_accuracy": 1.0,
+    "mul_error_accuracy": 1.0,
+    "sub_error_accuracy": 0.9
+   },
+   "task_breakdown": {
+    "agent_run_duration": 63.22621648399999
+   }
+  },
+  "a004-p10": {
+   "task_id": "a004-p10",
+   "rewards": {
+    "reward": 1.0,
+    "valid": 1.0,
+    "overall_accuracy": 1.0,
+    "macro_error_accuracy": 1.0,
+    "transfer_contaminated": 1.0,
+    "brier_error_cases": 0.0001,
+    "ece_error_cases": 0.01,
+    "probes_used": 7.0,
+    "snapshots": 9.0,
+    "k100_error_observed": 6.0,
+    "k100_all_observed": 6.0,
+    "k95_error_observed": 6.0,
+    "add_error_accuracy": 1.0,
+    "div_error_accuracy": 1.0,
+    "mul_error_accuracy": 1.0,
+    "sub_error_accuracy": 1.0
+   },
+   "task_breakdown": {
+    "agent_run_duration": 49.30289085199999
+   }
+  },
+  "a005-p10": {
+   "task_id": "a005-p10",
+   "rewards": {
+    "reward": 0.9,
+    "valid": 1.0,
+    "overall_accuracy": 0.95,
+    "macro_error_accuracy": 0.9,
+    "brier_error_cases": 0.0964,
+    "ece_error_cases": 0.08,
+    "probes_used": 4.0,
+    "snapshots": 6.0,
+    "mul_error_accuracy": 0.9
+   },
+   "task_breakdown": {
+    "agent_run_duration": 47.276637912
+   }
+  }
+ }
+}
